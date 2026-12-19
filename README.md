@@ -445,6 +445,7 @@ Reference ranges are established from large population samples and represent the
 | [LDL Friedewald Calculator](https://www.mdcalc.com/calc/3987/ldl-calculated) | Calculates LDL-C from total cholesterol, HDL, and triglycerides | MDCalc |
 | [ASCVD Risk Calculator](https://tools.acc.org/ASCVD-Risk-Estimator-Plus/) | 10-year cardiovascular risk (ACC/AHA pooled cohort equation) | ACC/AHA |
 | [HOMA-IR Calculator](https://www.mdcalc.com/calc/3990/homa-ir-homeostatic-model-assessment-for-insulin-resistance) | Insulin resistance from fasting glucose and insulin | MDCalc |
+| [eGFR (CKD-EPI 2021)](https://www.opicalc.com/calculators/nephrology/egfr-ckd-epi) | Estimates glomerular filtration rate from creatinine, age and sex | OpiCalc — free browser calculator |
 | [CKD-EPI eGFR](https://www.kidney.org/professionals/kdoqi/gfr_calculator) | KDIGO-endorsed kidney function calculator | NKF |
 | [Cardiovascular Risk — QRISK3](https://qrisk.org/three/) | UK-validated 10-year CVD risk | QRISK |
 | [TSH + thyroid hormone converter](https://www.thyroid.org/patient-thyroid-information/ct3-newsletter/) | Unit conversions for thyroid labs | ATA |
